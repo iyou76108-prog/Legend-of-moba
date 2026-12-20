@@ -5,11 +5,11 @@ const HeroScript = preload("res://scripts/actors/hero_controller.gd")
 const HudScript = preload("res://scripts/ui/mobile_hud.gd")
 const WaveScript = preload("res://scripts/systems/wave_spawner.gd")
 
-var world: Node3D
-var hero: CharacterBody3D
-var hud: CanvasLayer
+var world
+var hero
+var hud
 var camera: Camera3D
-var wave_spawner: Node
+var wave_spawner
 
 func _ready() -> void:
 	_setup_lighting()
@@ -42,11 +42,13 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	_update_camera(delta)
+	if is_instance_valid(hud) and is_instance_valid(hero):
+		hud.update_stats(hero.health, hero.max_health, hero.gold)
 
 func _update_camera(delta: float) -> void:
 	if not is_instance_valid(hero) or not is_instance_valid(camera):
 		return
-	var desired := hero.global_position + Vector3(0.0, 39.0, 34.0)
+	var desired: Vector3 = hero.global_position + Vector3(0.0, 39.0, 34.0)
 	camera.global_position = camera.global_position.lerp(desired, min(delta * 4.5, 1.0))
 	camera.look_at(hero.global_position + Vector3(0.0, 0.8, 0.0), Vector3.UP)
 

@@ -27,6 +27,21 @@ func _ready() -> void:
 	visual_root = Art.create_hero_visual(team_id, 0)
 	add_child(visual_root)
 
+func _unhandled_input(event: InputEvent) -> void:
+	if not event is InputEventKey or not event.pressed or event.echo:
+		return
+	match event.keycode:
+		KEY_SPACE:
+			request_attack()
+		KEY_Q:
+			cast_ability(0)
+		KEY_W:
+			cast_ability(1)
+		KEY_E:
+			cast_ability(2)
+		KEY_R:
+			cast_ability(3)
+
 func _physics_process(delta: float) -> void:
 	attack_timer = maxf(attack_timer - delta, 0.0)
 	for i in range(ability_cooldowns.size()):
@@ -81,7 +96,7 @@ func _damage_nearest_target(radius: float, damage: float) -> void:
 		return
 	var before := float(target.get("health"))
 	if target.has_method("receive_damage"):
-		target.receive_damage(damage)
+		target.call("receive_damage", damage)
 	if before > 0.0 and float(target.get("health")) <= 0.0:
 		gold += 35
 
@@ -93,7 +108,7 @@ func _damage_all_targets(radius: float, damage: float) -> void:
 			if global_position.distance_to(target.global_position) <= radius:
 				if target.has_method("receive_damage"):
 					var before := float(target.get("health"))
-					target.receive_damage(damage)
+					target.call("receive_damage", damage)
 					if before > 0.0 and float(target.get("health")) <= 0.0 and group_name == "creeps_1":
 						gold += 35
 
@@ -104,10 +119,13 @@ func _find_nearest_target(radius: float) -> Node3D:
 		for candidate in get_tree().get_nodes_in_group(group_name):
 			if not is_instance_valid(candidate):
 				continue
-			var distance := global_position.distance_to(candidate.global_position)
+			var candidate_3d := candidate as Node3D
+			if candidate_3d == null:
+				continue
+			var distance := global_position.distance_to(candidate_3d.global_position)
 			if distance < best_distance:
 				best_distance = distance
-				nearest = candidate
+				nearest = candidate_3d
 	return nearest
 
 func receive_damage(amount: float) -> void:
