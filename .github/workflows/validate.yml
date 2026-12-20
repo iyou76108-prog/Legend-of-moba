@@ -1,0 +1,24 @@
+name: Validate Godot project
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  godot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Godot 4.8 stable
+        run: |
+          curl -L --fail --retry 3 -o godot.zip \
+            https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+          unzip -q godot.zip -d godot-bin
+          chmod +x godot-bin/Godot_v4.8-stable_linux.x86_64
+      - name: Import project in headless mode
+        run: godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --editor --path . --quit
+      - name: Run project headlessly
+        run: timeout 20s godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --path . --quit-after 5
+      - name: Validate game catalogs
+        run: python3 tests/test_catalogs.py

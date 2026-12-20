@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "item-001",
+    "name": "Amberleaf Talisman",
+    "category": "weapon",
+    "price": 180,
+    "recipe": [],
+    "stats": {
+      "attack": 5
+    },
+    "passive": {
+      "id": "passive-1",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-1",
+      "effect": "dash",
+      "cooldown": 45
+    },
+    "tier": 1
+  },
+  {
+    "id": "item-002",
+    "name": "Ashen Longsword",
+    "category": "armor",
+    "price": 253,
+    "recipe": [],
+    "stats": {
+      "armor": 12
+    },
+    "passive": {
+      "id": "passive-2",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-003",
+    "name": "Aegis of the Grove",
+    "category": "magic",
+    "price": 326,
+    "recipe": [],
+    "stats": {
+      "ability_power": 19
+    },
+    "passive": {
+      "id": "passive-3",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-004",
+    "name": "Berserker's Greaves",
+    "category": "utility",
+    "price": 399,
+    "recipe": [],
+    "stats": {
+      "move_speed": 26
+    },
+    "passive": {
+      "id": "passive-4",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-005",
+    "name": "Crown of Quiet Stars",
+    "category": "consumable",
+    "price": 472,
+    "recipe": [],
+    "stats": {
+      "health": 10
+    },
+    "passive": {
+      "id": "passive-5",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-006",
+    "name": "Deepwater Charm",
+    "category": "weapon",
+    "price": 545,
+    "recipe": [],
+    "stats": {
+      "attack": 17
+    },
+    "passive": {
+      "id": "passive-6",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-007",
+    "name": "Dragonbone Edge",
+    "category": "armor",
+    "price": 618,
+    "recipe": [],
+    "stats": {
+      "armor": 24
+    },
+    "passive": {
+      "id": "passive-7",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-008",
+    "name": "Duskweave Cloak",
+    "category": "magic",
+    "price": 691,
+    "recipe": [],
+    "stats": {
+      "ability_power": 8
+    },
+    "passive": {
+      "id": "passive-8",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-009",
+    "name": "Echoing Scepter",
+    "category": "utility",
+    "price": 764,
+    "recipe": [],
+    "stats": {
+      "move_speed": 15
+    },
+    "passive": {
+      "id": "passive-9",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-010",
+    "name": "Emberglass Core",
+    "category": "consumable",
+    "price": 837,
+    "recipe": [],
+    "stats": {
+      "health": 22
+    },
+    "passive": {
+      "id": "passive-10",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-011",
+    "name": "Frostbound Buckler",
+    "category": "weapon",
+    "price": 910,
+    "recipe": [],
+    "stats": {
+      "attack": 6
+    },
+    "passive": {
+      "id": "passive-11",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-11",
+      "effect": "shield",
+      "cooldown": 50
+    },
+    "tier": 1
+  },
+  {
+    "id": "item-012",
+    "name": "Gale-Step Boots",
+    "category": "armor",
+    "price": 983,
+    "recipe": [],
+    "stats": {
+      "armor": 13
+    },
+    "passive": {
+      "id": "passive-12",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-013",
+    "name": "Guardian's Oath",
+    "category": "magic",
+    "price": 1056,
+    "recipe": [],
+    "stats": {
+      "ability_power": 20
+    },
+    "passive": {
+      "id": "passive-13",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-014",
+    "name": "Heart of the Mountain",
+    "category": "utility",
+    "price": 1129,
+    "recipe": [],
+    "stats": {
+      "move_speed": 27
+    },
+    "passive": {
+      "id": "passive-14",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-015",
+    "name": "Ivory Recurve",
+    "category": "consumable",
+    "price": 1202,
+    "recipe": [],
+    "stats": {
+      "health": 11
+    },
+    "passive": {
+      "id": "passive-15",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-016",
+    "name": "Jade Wardstone",
+    "category": "weapon",
+    "price": 1275,
+    "recipe": [],
+    "stats": {
+      "attack": 18
+    },
+    "passive": {
+      "id": "passive-16",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-017",
+    "name": "Kingsfall Blade",
+    "category": "armor",
+    "price": 1348,
+    "recipe": [],
+    "stats": {
+      "armor": 25
+    },
+    "passive": {
+      "id": "passive-17",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-018",
+    "name": "Lantern of Dawn",
+    "category": "magic",
+    "price": 1421,
+    "recipe": [],
+    "stats": {
+      "ability_power": 9
+    },
+    "passive": {
+      "id": "passive-18",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-019",
+    "name": "Moonlit Pendant",
+    "category": "utility",
+    "price": 1494,
+    "recipe": [],
+    "stats": {
+      "move_speed": 16
+    },
+    "passive": {
+      "id": "passive-19",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-020",
+    "name": "Nightglass Orb",
+    "category": "consumable",
+    "price": 1567,
+    "recipe": [],
+    "stats": {
+      "health": 23
+    },
+    "passive": {
+      "id": "passive-20",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-021",
+    "name": "Obsidian Mail",
+    "category": "weapon",
+    "price": 220,
+    "recipe": [],
+    "stats": {
+      "attack": 7
+    },
+    "passive": {
+      "id": "passive-21",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-21",
+      "effect": "burst",
+      "cooldown": 55
+    },
+    "tier": 1
+  },
+  {
+    "id": "item-022",
+    "name": "Phoenix Feather",
+    "category": "armor",
+    "price": 293,
+    "recipe": [],
+    "stats": {
+      "armor": 14
+    },
+    "passive": {
+      "id": "passive-22",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-023",
+    "name": "Quickening Draught",
+    "category": "magic",
+    "price": 366,
+    "recipe": [],
+    "stats": {
+      "ability_power": 21
+    },
+    "passive": {
+      "id": "passive-23",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-024",
+    "name": "Runic Compass",
+    "category": "utility",
+    "price": 439,
+    "recipe": [],
+    "stats": {
+      "move_speed": 5
+    },
+    "passive": {
+      "id": "passive-24",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-025",
+    "name": "Stormcaller's Rod",
+    "category": "consumable",
+    "price": 512,
+    "recipe": [],
+    "stats": {
+      "health": 12
+    },
+    "passive": {
+      "id": "passive-25",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-026",
+    "name": "Thornmail Vest",
+    "category": "weapon",
+    "price": 585,
+    "recipe": [],
+    "stats": {
+      "attack": 19
+    },
+    "passive": {
+      "id": "passive-26",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-027",
+    "name": "Umbral Pendant",
+    "category": "armor",
+    "price": 658,
+    "recipe": [],
+    "stats": {
+      "armor": 26
+    },
+    "passive": {
+      "id": "passive-27",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-028",
+    "name": "Verdant Branch",
+    "category": "magic",
+    "price": 731,
+    "recipe": [],
+    "stats": {
+      "ability_power": 10
+    },
+    "passive": {
+      "id": "passive-28",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-029",
+    "name": "Warden's Shield",
+    "category": "utility",
+    "price": 804,
+    "recipe": [],
+    "stats": {
+      "move_speed": 17
+    },
+    "passive": {
+      "id": "passive-29",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-030",
+    "name": "Windrunner Bow",
+    "category": "consumable",
+    "price": 877,
+    "recipe": [],
+    "stats": {
+      "health": 24
+    },
+    "passive": {
+      "id": "passive-30",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 1
+  },
+  {
+    "id": "item-031",
+    "name": "Arcane Codex",
+    "category": "weapon",
+    "price": 950,
+    "recipe": [],
+    "stats": {
+      "attack": 8
+    },
+    "passive": {
+      "id": "passive-31",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-31",
+      "effect": "cleanse",
+      "cooldown": 60
+    },
+    "tier": 2
+  },
+  {
+    "id": "item-032",
+    "name": "Bloodstone Ring",
+    "category": "armor",
+    "price": 1023,
+    "recipe": [],
+    "stats": {
+      "armor": 15
+    },
+    "passive": {
+      "id": "passive-32",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-033",
+    "name": "Celestial Lens",
+    "category": "magic",
+    "price": 1096,
+    "recipe": [],
+    "stats": {
+      "ability_power": 22
+    },
+    "passive": {
+      "id": "passive-33",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-034",
+    "name": "Dreadnought Plate",
+    "category": "utility",
+    "price": 1169,
+    "recipe": [],
+    "stats": {
+      "move_speed": 6
+    },
+    "passive": {
+      "id": "passive-34",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-035",
+    "name": "Everfrost Shard",
+    "category": "consumable",
+    "price": 1242,
+    "recipe": [],
+    "stats": {
+      "health": 13
+    },
+    "passive": {
+      "id": "passive-35",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-036",
+    "name": "Flamekeeper's Band",
+    "category": "weapon",
+    "price": 1315,
+    "recipe": [],
+    "stats": {
+      "attack": 20
+    },
+    "passive": {
+      "id": "passive-36",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-037",
+    "name": "Glacial Mantle",
+    "category": "armor",
+    "price": 1388,
+    "recipe": [],
+    "stats": {
+      "armor": 27
+    },
+    "passive": {
+      "id": "passive-37",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-038",
+    "name": "Hollowfang Dagger",
+    "category": "magic",
+    "price": 1461,
+    "recipe": [],
+    "stats": {
+      "ability_power": 11
+    },
+    "passive": {
+      "id": "passive-38",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-039",
+    "name": "Ironroot Armor",
+    "category": "utility",
+    "price": 1534,
+    "recipe": [],
+    "stats": {
+      "move_speed": 18
+    },
+    "passive": {
+      "id": "passive-39",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-040",
+    "name": "Jeweled Catalyst",
+    "category": "consumable",
+    "price": 187,
+    "recipe": [],
+    "stats": {
+      "health": 25
+    },
+    "passive": {
+      "id": "passive-40",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-041",
+    "name": "Kindler's Wand",
+    "category": "weapon",
+    "price": 260,
+    "recipe": [],
+    "stats": {
+      "attack": 9
+    },
+    "passive": {
+      "id": "passive-41",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-41",
+      "effect": "heal",
+      "cooldown": 65
+    },
+    "tier": 2
+  },
+  {
+    "id": "item-042",
+    "name": "Lastlight Medallion",
+    "category": "armor",
+    "price": 333,
+    "recipe": [],
+    "stats": {
+      "armor": 16
+    },
+    "passive": {
+      "id": "passive-42",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-043",
+    "name": "Mistral Boots",
+    "category": "magic",
+    "price": 406,
+    "recipe": [],
+    "stats": {
+      "ability_power": 23
+    },
+    "passive": {
+      "id": "passive-43",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-044",
+    "name": "Nullstone Amulet",
+    "category": "utility",
+    "price": 479,
+    "recipe": [],
+    "stats": {
+      "move_speed": 7
+    },
+    "passive": {
+      "id": "passive-44",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-045",
+    "name": "Oathbreaker Axe",
+    "category": "consumable",
+    "price": 552,
+    "recipe": [],
+    "stats": {
+      "health": 14
+    },
+    "passive": {
+      "id": "passive-45",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-046",
+    "name": "Prism of Clarity",
+    "category": "weapon",
+    "price": 625,
+    "recipe": [],
+    "stats": {
+      "attack": 21
+    },
+    "passive": {
+      "id": "passive-46",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-047",
+    "name": "Quicksilver Cloak",
+    "category": "armor",
+    "price": 698,
+    "recipe": [],
+    "stats": {
+      "armor": 5
+    },
+    "passive": {
+      "id": "passive-47",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-048",
+    "name": "Riftglass Focus",
+    "category": "magic",
+    "price": 771,
+    "recipe": [],
+    "stats": {
+      "ability_power": 12
+    },
+    "passive": {
+      "id": "passive-48",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-049",
+    "name": "Soulforge Hammer",
+    "category": "utility",
+    "price": 844,
+    "recipe": [],
+    "stats": {
+      "move_speed": 19
+    },
+    "passive": {
+      "id": "passive-49",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-050",
+    "name": "Thunderhead Crest",
+    "category": "consumable",
+    "price": 917,
+    "recipe": [],
+    "stats": {
+      "health": 26
+    },
+    "passive": {
+      "id": "passive-50",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-051",
+    "name": "Unbroken Greaves",
+    "category": "weapon",
+    "price": 990,
+    "recipe": [],
+    "stats": {
+      "attack": 10
+    },
+    "passive": {
+      "id": "passive-51",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-51",
+      "effect": "dash",
+      "cooldown": 70
+    },
+    "tier": 2
+  },
+  {
+    "id": "item-052",
+    "name": "Voidheart Crystal",
+    "category": "armor",
+    "price": 1063,
+    "recipe": [],
+    "stats": {
+      "armor": 17
+    },
+    "passive": {
+      "id": "passive-52",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-053",
+    "name": "Warbanner of Valor",
+    "category": "magic",
+    "price": 1136,
+    "recipe": [],
+    "stats": {
+      "ability_power": 24
+    },
+    "passive": {
+      "id": "passive-53",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-054",
+    "name": "Witchlight Lantern",
+    "category": "utility",
+    "price": 1209,
+    "recipe": [],
+    "stats": {
+      "move_speed": 8
+    },
+    "passive": {
+      "id": "passive-54",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-055",
+    "name": "Zephyr Sash",
+    "category": "consumable",
+    "price": 1282,
+    "recipe": [],
+    "stats": {
+      "health": 15
+    },
+    "passive": {
+      "id": "passive-55",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-056",
+    "name": "Anvil of Resolve",
+    "category": "weapon",
+    "price": 1355,
+    "recipe": [],
+    "stats": {
+      "attack": 22
+    },
+    "passive": {
+      "id": "passive-56",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-057",
+    "name": "Blackthorn Guard",
+    "category": "armor",
+    "price": 1428,
+    "recipe": [],
+    "stats": {
+      "armor": 6
+    },
+    "passive": {
+      "id": "passive-57",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-058",
+    "name": "Cinderwake Staff",
+    "category": "magic",
+    "price": 1501,
+    "recipe": [],
+    "stats": {
+      "ability_power": 13
+    },
+    "passive": {
+      "id": "passive-58",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-059",
+    "name": "Dawnbringer Charm",
+    "category": "utility",
+    "price": 1574,
+    "recipe": [],
+    "stats": {
+      "move_speed": 20
+    },
+    "passive": {
+      "id": "passive-59",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-060",
+    "name": "Ebonsteel Sabre",
+    "category": "consumable",
+    "price": 227,
+    "recipe": [],
+    "stats": {
+      "health": 27
+    },
+    "passive": {
+      "id": "passive-60",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-061",
+    "name": "Farsight Monocle",
+    "category": "weapon",
+    "price": 300,
+    "recipe": [],
+    "stats": {
+      "attack": 11
+    },
+    "passive": {
+      "id": "passive-61",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-61",
+      "effect": "shield",
+      "cooldown": 75
+    },
+    "tier": 2
+  },
+  {
+    "id": "item-062",
+    "name": "Gravemoss Totem",
+    "category": "armor",
+    "price": 373,
+    "recipe": [],
+    "stats": {
+      "armor": 18
+    },
+    "passive": {
+      "id": "passive-62",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-063",
+    "name": "Horizon Quiver",
+    "category": "magic",
+    "price": 446,
+    "recipe": [],
+    "stats": {
+      "ability_power": 25
+    },
+    "passive": {
+      "id": "passive-63",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-064",
+    "name": "Ironwind Sabatons",
+    "category": "utility",
+    "price": 519,
+    "recipe": [],
+    "stats": {
+      "move_speed": 9
+    },
+    "passive": {
+      "id": "passive-64",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-065",
+    "name": "Jadefire Idol",
+    "category": "consumable",
+    "price": 592,
+    "recipe": [],
+    "stats": {
+      "health": 16
+    },
+    "passive": {
+      "id": "passive-65",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-066",
+    "name": "Keenedge Kit",
+    "category": "weapon",
+    "price": 665,
+    "recipe": [],
+    "stats": {
+      "attack": 23
+    },
+    "passive": {
+      "id": "passive-66",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-067",
+    "name": "Lifebloom Chalice",
+    "category": "armor",
+    "price": 738,
+    "recipe": [],
+    "stats": {
+      "armor": 7
+    },
+    "passive": {
+      "id": "passive-67",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-068",
+    "name": "Mirrorguard Aegis",
+    "category": "magic",
+    "price": 811,
+    "recipe": [],
+    "stats": {
+      "ability_power": 14
+    },
+    "passive": {
+      "id": "passive-68",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-069",
+    "name": "Nethercoil Wand",
+    "category": "utility",
+    "price": 884,
+    "recipe": [],
+    "stats": {
+      "move_speed": 21
+    },
+    "passive": {
+      "id": "passive-69",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-070",
+    "name": "Oakenheart Shield",
+    "category": "consumable",
+    "price": 957,
+    "recipe": [],
+    "stats": {
+      "health": 5
+    },
+    "passive": {
+      "id": "passive-70",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 2
+  },
+  {
+    "id": "item-071",
+    "name": "Pulsefire Core",
+    "category": "weapon",
+    "price": 1030,
+    "recipe": [],
+    "stats": {
+      "attack": 12
+    },
+    "passive": {
+      "id": "passive-71",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-71",
+      "effect": "burst",
+      "cooldown": 80
+    },
+    "tier": 3
+  },
+  {
+    "id": "item-072",
+    "name": "Quietus Blade",
+    "category": "armor",
+    "price": 1103,
+    "recipe": [],
+    "stats": {
+      "armor": 19
+    },
+    "passive": {
+      "id": "passive-72",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-073",
+    "name": "Rainsong Locket",
+    "category": "magic",
+    "price": 1176,
+    "recipe": [],
+    "stats": {
+      "ability_power": 26
+    },
+    "passive": {
+      "id": "passive-73",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-074",
+    "name": "Silvershard Bow",
+    "category": "utility",
+    "price": 1249,
+    "recipe": [],
+    "stats": {
+      "move_speed": 10
+    },
+    "passive": {
+      "id": "passive-74",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-075",
+    "name": "Tidecaller Shell",
+    "category": "consumable",
+    "price": 1322,
+    "recipe": [],
+    "stats": {
+      "health": 17
+    },
+    "passive": {
+      "id": "passive-75",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-076",
+    "name": "Unmaking Stone",
+    "category": "weapon",
+    "price": 1395,
+    "recipe": [],
+    "stats": {
+      "attack": 24
+    },
+    "passive": {
+      "id": "passive-76",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-077",
+    "name": "Vanguard Standard",
+    "category": "armor",
+    "price": 1468,
+    "recipe": [],
+    "stats": {
+      "armor": 8
+    },
+    "passive": {
+      "id": "passive-77",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-078",
+    "name": "Whisperwind Boots",
+    "category": "magic",
+    "price": 1541,
+    "recipe": [],
+    "stats": {
+      "ability_power": 15
+    },
+    "passive": {
+      "id": "passive-78",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-079",
+    "name": "Xenolith Prism",
+    "category": "utility",
+    "price": 194,
+    "recipe": [],
+    "stats": {
+      "move_speed": 22
+    },
+    "passive": {
+      "id": "passive-79",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-080",
+    "name": "Yewwood Longbow",
+    "category": "consumable",
+    "price": 267,
+    "recipe": [],
+    "stats": {
+      "health": 6
+    },
+    "passive": {
+      "id": "passive-80",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-081",
+    "name": "Zealot's Emblem",
+    "category": "weapon",
+    "price": 340,
+    "recipe": [],
+    "stats": {
+      "attack": 13
+    },
+    "passive": {
+      "id": "passive-81",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-81",
+      "effect": "cleanse",
+      "cooldown": 85
+    },
+    "tier": 3
+  },
+  {
+    "id": "item-082",
+    "name": "Arcanist's Satchel",
+    "category": "armor",
+    "price": 413,
+    "recipe": [],
+    "stats": {
+      "armor": 20
+    },
+    "passive": {
+      "id": "passive-82",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-083",
+    "name": "Bastion Ring",
+    "category": "magic",
+    "price": 486,
+    "recipe": [],
+    "stats": {
+      "ability_power": 27
+    },
+    "passive": {
+      "id": "passive-83",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-084",
+    "name": "Crimson Phial",
+    "category": "utility",
+    "price": 559,
+    "recipe": [],
+    "stats": {
+      "move_speed": 11
+    },
+    "passive": {
+      "id": "passive-84",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-085",
+    "name": "Driftglass Pendant",
+    "category": "consumable",
+    "price": 632,
+    "recipe": [],
+    "stats": {
+      "health": 18
+    },
+    "passive": {
+      "id": "passive-85",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-086",
+    "name": "Elderwood Staff",
+    "category": "weapon",
+    "price": 705,
+    "recipe": [],
+    "stats": {
+      "attack": 25
+    },
+    "passive": {
+      "id": "passive-86",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-087",
+    "name": "Fang of the Hunt",
+    "category": "armor",
+    "price": 778,
+    "recipe": [],
+    "stats": {
+      "armor": 9
+    },
+    "passive": {
+      "id": "passive-87",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-088",
+    "name": "Gilded Hourglass",
+    "category": "magic",
+    "price": 851,
+    "recipe": [],
+    "stats": {
+      "ability_power": 16
+    },
+    "passive": {
+      "id": "passive-88",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-089",
+    "name": "Hearthfire Stone",
+    "category": "utility",
+    "price": 924,
+    "recipe": [],
+    "stats": {
+      "move_speed": 23
+    },
+    "passive": {
+      "id": "passive-89",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-090",
+    "name": "Inkbound Grimoire",
+    "category": "consumable",
+    "price": 997,
+    "recipe": [],
+    "stats": {
+      "health": 7
+    },
+    "passive": {
+      "id": "passive-90",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-091",
+    "name": "Jester's Coin",
+    "category": "weapon",
+    "price": 1070,
+    "recipe": [],
+    "stats": {
+      "attack": 14
+    },
+    "passive": {
+      "id": "passive-91",
+      "effect": "impact"
+    },
+    "active": {
+      "id": "active-91",
+      "effect": "heal",
+      "cooldown": 45
+    },
+    "tier": 3
+  },
+  {
+    "id": "item-092",
+    "name": "Kinetic Bracer",
+    "category": "armor",
+    "price": 1143,
+    "recipe": [],
+    "stats": {
+      "armor": 21
+    },
+    "passive": {
+      "id": "passive-92",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-093",
+    "name": "Luminary Seal",
+    "category": "magic",
+    "price": 1216,
+    "recipe": [],
+    "stats": {
+      "ability_power": 5
+    },
+    "passive": {
+      "id": "passive-93",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-094",
+    "name": "Mourning Bell",
+    "category": "utility",
+    "price": 1289,
+    "recipe": [],
+    "stats": {
+      "move_speed": 12
+    },
+    "passive": {
+      "id": "passive-94",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-095",
+    "name": "Northstar Compass",
+    "category": "consumable",
+    "price": 1362,
+    "recipe": [],
+    "stats": {
+      "health": 19
+    },
+    "passive": {
+      "id": "passive-95",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-096",
+    "name": "Oracle's Veil",
+    "category": "weapon",
+    "price": 1435,
+    "recipe": [],
+    "stats": {
+      "attack": 26
+    },
+    "passive": {
+      "id": "passive-96",
+      "effect": "impact"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-097",
+    "name": "Penumbral Crown",
+    "category": "armor",
+    "price": 1508,
+    "recipe": [],
+    "stats": {
+      "armor": 10
+    },
+    "passive": {
+      "id": "passive-97",
+      "effect": "resilience"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-098",
+    "name": "Quickdraw Harness",
+    "category": "magic",
+    "price": 1581,
+    "recipe": [],
+    "stats": {
+      "ability_power": 17
+    },
+    "passive": {
+      "id": "passive-98",
+      "effect": "focus"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-099",
+    "name": "Ravager's Mark",
+    "category": "utility",
+    "price": 234,
+    "recipe": [],
+    "stats": {
+      "move_speed": 24
+    },
+    "passive": {
+      "id": "passive-99",
+      "effect": "haste"
+    },
+    "active": null,
+    "tier": 3
+  },
+  {
+    "id": "item-100",
+    "name": "Sovereign's Mantle",
+    "category": "consumable",
+    "price": 307,
+    "recipe": [],
+    "stats": {
+      "health": 8
+    },
+    "passive": {
+      "id": "passive-100",
+      "effect": "vitality"
+    },
+    "active": null,
+    "tier": 3
+  }
+]

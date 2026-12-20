@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "astra-dawnblade",
+    "name": "Astra Dawnblade",
+    "role": "Carry",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 590,
+      "attack": 65,
+      "armor": 22,
+      "mana": 300,
+      "move_speed": 8.4
+    },
+    "abilities": [
+      {
+        "id": "astra-dawnblade-q",
+        "name": "Solar Arc",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Solar Arc — a focused strike."
+      },
+      {
+        "id": "astra-dawnblade-w",
+        "name": "Radiant Guard",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Radiant Guard — a tactical area effect."
+      },
+      {
+        "id": "astra-dawnblade-e",
+        "name": "Flash Step",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Flash Step — a repositioning or control technique."
+      },
+      {
+        "id": "astra-dawnblade-r",
+        "name": "Celestial Verdict",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Celestial Verdict — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "brann-ironroot",
+    "name": "Brann Ironroot",
+    "role": "Tank",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 850,
+      "attack": 48,
+      "armor": 38,
+      "mana": 260,
+      "move_speed": 7.3
+    },
+    "abilities": [
+      {
+        "id": "brann-ironroot-q",
+        "name": "Stone Hook",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Stone Hook — a focused strike."
+      },
+      {
+        "id": "brann-ironroot-w",
+        "name": "Bastion Stance",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Bastion Stance — a tactical area effect."
+      },
+      {
+        "id": "brann-ironroot-e",
+        "name": "Faultline",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Faultline — a repositioning or control technique."
+      },
+      {
+        "id": "brann-ironroot-r",
+        "name": "Mountain's Heart",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Mountain's Heart — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "nyra-moonveil",
+    "name": "Nyra Moonveil",
+    "role": "Assassin",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 620,
+      "attack": 72,
+      "armor": 24,
+      "mana": 280,
+      "move_speed": 9.1
+    },
+    "abilities": [
+      {
+        "id": "nyra-moonveil-q",
+        "name": "Crescent Cut",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Crescent Cut — a focused strike."
+      },
+      {
+        "id": "nyra-moonveil-w",
+        "name": "Veilwalk",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Veilwalk — a tactical area effect."
+      },
+      {
+        "id": "nyra-moonveil-e",
+        "name": "Night Bloom",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Night Bloom — a repositioning or control technique."
+      },
+      {
+        "id": "nyra-moonveil-r",
+        "name": "Eclipse Dance",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Eclipse Dance — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "kael-emberlord",
+    "name": "Kael Emberlord",
+    "role": "Mage",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 560,
+      "attack": 45,
+      "armor": 20,
+      "mana": 440,
+      "move_speed": 7.8
+    },
+    "abilities": [
+      {
+        "id": "kael-emberlord-q",
+        "name": "Cinder Lance",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Cinder Lance — a focused strike."
+      },
+      {
+        "id": "kael-emberlord-w",
+        "name": "Ashen Circle",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Ashen Circle — a tactical area effect."
+      },
+      {
+        "id": "kael-emberlord-e",
+        "name": "Flame Surge",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Flame Surge — a repositioning or control technique."
+      },
+      {
+        "id": "kael-emberlord-r",
+        "name": "Worldfire",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Worldfire — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "sera-tidecaller",
+    "name": "Sera Tidecaller",
+    "role": "Support",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 650,
+      "attack": 43,
+      "armor": 26,
+      "mana": 420,
+      "move_speed": 7.9
+    },
+    "abilities": [
+      {
+        "id": "sera-tidecaller-q",
+        "name": "Tidal Thread",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Tidal Thread — a focused strike."
+      },
+      {
+        "id": "sera-tidecaller-w",
+        "name": "Healing Current",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Healing Current — a tactical area effect."
+      },
+      {
+        "id": "sera-tidecaller-e",
+        "name": "Undertow",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Undertow — a repositioning or control technique."
+      },
+      {
+        "id": "sera-tidecaller-r",
+        "name": "Maelstrom",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Maelstrom — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "vex-shadowthorn",
+    "name": "Vex Shadowthorn",
+    "role": "Assassin",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 620,
+      "attack": 72,
+      "armor": 24,
+      "mana": 280,
+      "move_speed": 9.1
+    },
+    "abilities": [
+      {
+        "id": "vex-shadowthorn-q",
+        "name": "Venom Mark",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Venom Mark — a focused strike."
+      },
+      {
+        "id": "vex-shadowthorn-w",
+        "name": "Umbral Step",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Umbral Step — a tactical area effect."
+      },
+      {
+        "id": "vex-shadowthorn-e",
+        "name": "Thorn Cage",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Thorn Cage — a repositioning or control technique."
+      },
+      {
+        "id": "vex-shadowthorn-r",
+        "name": "Heartseeker",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Heartseeker — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "orik-stormward",
+    "name": "Orik Stormward",
+    "role": "Tank",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 850,
+      "attack": 48,
+      "armor": 38,
+      "mana": 260,
+      "move_speed": 7.3
+    },
+    "abilities": [
+      {
+        "id": "orik-stormward-q",
+        "name": "Thunderclap",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Thunderclap — a focused strike."
+      },
+      {
+        "id": "orik-stormward-w",
+        "name": "Stormwall",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Stormwall — a tactical area effect."
+      },
+      {
+        "id": "orik-stormward-e",
+        "name": "Charged Leap",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Charged Leap — a repositioning or control technique."
+      },
+      {
+        "id": "orik-stormward-r",
+        "name": "Tempest Crown",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Tempest Crown — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "lyra-starweaver",
+    "name": "Lyra Starweaver",
+    "role": "Mage",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 560,
+      "attack": 45,
+      "armor": 20,
+      "mana": 440,
+      "move_speed": 7.8
+    },
+    "abilities": [
+      {
+        "id": "lyra-starweaver-q",
+        "name": "Star Shard",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Star Shard — a focused strike."
+      },
+      {
+        "id": "lyra-starweaver-w",
+        "name": "Astral Bind",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Astral Bind — a tactical area effect."
+      },
+      {
+        "id": "lyra-starweaver-e",
+        "name": "Comet Trail",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Comet Trail — a repositioning or control technique."
+      },
+      {
+        "id": "lyra-starweaver-r",
+        "name": "Nova Bloom",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Nova Bloom — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "torren-wildhorn",
+    "name": "Torren Wildhorn",
+    "role": "Bruiser",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 740,
+      "attack": 61,
+      "armor": 31,
+      "mana": 300,
+      "move_speed": 8
+    },
+    "abilities": [
+      {
+        "id": "torren-wildhorn-q",
+        "name": "Gore Rush",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Gore Rush — a focused strike."
+      },
+      {
+        "id": "torren-wildhorn-w",
+        "name": "Warcry",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Warcry — a tactical area effect."
+      },
+      {
+        "id": "torren-wildhorn-e",
+        "name": "Rending Hooves",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Rending Hooves — a repositioning or control technique."
+      },
+      {
+        "id": "torren-wildhorn-r",
+        "name": "Alpha's Charge",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Alpha's Charge — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "mira-frostbloom",
+    "name": "Mira Frostbloom",
+    "role": "Mage",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 560,
+      "attack": 45,
+      "armor": 20,
+      "mana": 440,
+      "move_speed": 7.8
+    },
+    "abilities": [
+      {
+        "id": "mira-frostbloom-q",
+        "name": "Frost Needle",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Frost Needle — a focused strike."
+      },
+      {
+        "id": "mira-frostbloom-w",
+        "name": "Crystal Veil",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Crystal Veil — a tactical area effect."
+      },
+      {
+        "id": "mira-frostbloom-e",
+        "name": "Glacial Path",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Glacial Path — a repositioning or control technique."
+      },
+      {
+        "id": "mira-frostbloom-r",
+        "name": "Winter's Throne",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Winter's Throne — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "darius-goldmane",
+    "name": "Darius Goldmane",
+    "role": "Carry",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 590,
+      "attack": 65,
+      "armor": 22,
+      "mana": 300,
+      "move_speed": 8.4
+    },
+    "abilities": [
+      {
+        "id": "darius-goldmane-q",
+        "name": "Lion's Edge",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Lion's Edge — a focused strike."
+      },
+      {
+        "id": "darius-goldmane-w",
+        "name": "Royal Guard",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Royal Guard — a tactical area effect."
+      },
+      {
+        "id": "darius-goldmane-e",
+        "name": "Pursuit",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Pursuit — a repositioning or control technique."
+      },
+      {
+        "id": "darius-goldmane-r",
+        "name": "King's Sentence",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "King's Sentence — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "elin-leafwhisper",
+    "name": "Elin Leafwhisper",
+    "role": "Support",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 650,
+      "attack": 43,
+      "armor": 26,
+      "mana": 420,
+      "move_speed": 7.9
+    },
+    "abilities": [
+      {
+        "id": "elin-leafwhisper-q",
+        "name": "Seed Shot",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Seed Shot — a focused strike."
+      },
+      {
+        "id": "elin-leafwhisper-w",
+        "name": "Bramble Ward",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Bramble Ward — a tactical area effect."
+      },
+      {
+        "id": "elin-leafwhisper-e",
+        "name": "Grove Step",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Grove Step — a repositioning or control technique."
+      },
+      {
+        "id": "elin-leafwhisper-r",
+        "name": "Verdant Rebirth",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Verdant Rebirth — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "riven-ashbreaker",
+    "name": "Riven Ashbreaker",
+    "role": "Bruiser",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 740,
+      "attack": 61,
+      "armor": 31,
+      "mana": 300,
+      "move_speed": 8
+    },
+    "abilities": [
+      {
+        "id": "riven-ashbreaker-q",
+        "name": "Sunder",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Sunder — a focused strike."
+      },
+      {
+        "id": "riven-ashbreaker-w",
+        "name": "Battle Rhythm",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Battle Rhythm — a tactical area effect."
+      },
+      {
+        "id": "riven-ashbreaker-e",
+        "name": "Iron Advance",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Iron Advance — a repositioning or control technique."
+      },
+      {
+        "id": "riven-ashbreaker-r",
+        "name": "Last Stand",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Last Stand — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "zara-sunspire",
+    "name": "Zara Sunspire",
+    "role": "Support",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 650,
+      "attack": 43,
+      "armor": 26,
+      "mana": 420,
+      "move_speed": 7.9
+    },
+    "abilities": [
+      {
+        "id": "zara-sunspire-q",
+        "name": "Sunbeam",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Sunbeam — a focused strike."
+      },
+      {
+        "id": "zara-sunspire-w",
+        "name": "Halo of Dawn",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Halo of Dawn — a tactical area effect."
+      },
+      {
+        "id": "zara-sunspire-e",
+        "name": "Mercy Dash",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Mercy Dash — a repositioning or control technique."
+      },
+      {
+        "id": "zara-sunspire-r",
+        "name": "Solar Benediction",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Solar Benediction — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "fenric-duskfang",
+    "name": "Fenric Duskfang",
+    "role": "Assassin",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 620,
+      "attack": 72,
+      "armor": 24,
+      "mana": 280,
+      "move_speed": 9.1
+    },
+    "abilities": [
+      {
+        "id": "fenric-duskfang-q",
+        "name": "Dusk Claw",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Dusk Claw — a focused strike."
+      },
+      {
+        "id": "fenric-duskfang-w",
+        "name": "Smoke Pounce",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Smoke Pounce — a tactical area effect."
+      },
+      {
+        "id": "fenric-duskfang-e",
+        "name": "Blood Trail",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Blood Trail — a repositioning or control technique."
+      },
+      {
+        "id": "fenric-duskfang-r",
+        "name": "Pack of Shadows",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Pack of Shadows — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "iona-runeweaver",
+    "name": "Iona Runeweaver",
+    "role": "Mage",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 560,
+      "attack": 45,
+      "armor": 20,
+      "mana": 440,
+      "move_speed": 7.8
+    },
+    "abilities": [
+      {
+        "id": "iona-runeweaver-q",
+        "name": "Rune Bolt",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Rune Bolt — a focused strike."
+      },
+      {
+        "id": "iona-runeweaver-w",
+        "name": "Glyph Snare",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Glyph Snare — a tactical area effect."
+      },
+      {
+        "id": "iona-runeweaver-e",
+        "name": "Arcane Shift",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Arcane Shift — a repositioning or control technique."
+      },
+      {
+        "id": "iona-runeweaver-r",
+        "name": "Runic Cataclysm",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Runic Cataclysm — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "garruk-deepstone",
+    "name": "Garruk Deepstone",
+    "role": "Tank",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 850,
+      "attack": 48,
+      "armor": 38,
+      "mana": 260,
+      "move_speed": 7.3
+    },
+    "abilities": [
+      {
+        "id": "garruk-deepstone-q",
+        "name": "Granite Fist",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Granite Fist — a focused strike."
+      },
+      {
+        "id": "garruk-deepstone-w",
+        "name": "Quake Guard",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Quake Guard — a tactical area effect."
+      },
+      {
+        "id": "garruk-deepstone-e",
+        "name": "Boulder Roll",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Boulder Roll — a repositioning or control technique."
+      },
+      {
+        "id": "garruk-deepstone-r",
+        "name": "Worldsplitter",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Worldsplitter — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "selene-mistwalker",
+    "name": "Selene Mistwalker",
+    "role": "Carry",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 590,
+      "attack": 65,
+      "armor": 22,
+      "mana": 300,
+      "move_speed": 8.4
+    },
+    "abilities": [
+      {
+        "id": "selene-mistwalker-q",
+        "name": "Mist Arrow",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Mist Arrow — a focused strike."
+      },
+      {
+        "id": "selene-mistwalker-w",
+        "name": "Phantom String",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Phantom String — a tactical area effect."
+      },
+      {
+        "id": "selene-mistwalker-e",
+        "name": "Silverstep",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Silverstep — a repositioning or control technique."
+      },
+      {
+        "id": "selene-mistwalker-r",
+        "name": "Moonfall",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Moonfall — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "pax-clockwork",
+    "name": "Pax Clockwork",
+    "role": "Support",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 650,
+      "attack": 43,
+      "armor": 26,
+      "mana": 420,
+      "move_speed": 7.9
+    },
+    "abilities": [
+      {
+        "id": "pax-clockwork-q",
+        "name": "Gear Toss",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Gear Toss — a focused strike."
+      },
+      {
+        "id": "pax-clockwork-w",
+        "name": "Overclock",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Overclock — a tactical area effect."
+      },
+      {
+        "id": "pax-clockwork-e",
+        "name": "Magnetic Pull",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Magnetic Pull — a repositioning or control technique."
+      },
+      {
+        "id": "pax-clockwork-r",
+        "name": "Timekeeper",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Timekeeper — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "vael-voidspeaker",
+    "name": "Vael Voidspeaker",
+    "role": "Mage",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 560,
+      "attack": 45,
+      "armor": 20,
+      "mana": 440,
+      "move_speed": 7.8
+    },
+    "abilities": [
+      {
+        "id": "vael-voidspeaker-q",
+        "name": "Void Needle",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Void Needle — a focused strike."
+      },
+      {
+        "id": "vael-voidspeaker-w",
+        "name": "Null Field",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Null Field — a tactical area effect."
+      },
+      {
+        "id": "vael-voidspeaker-e",
+        "name": "Rift Blink",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Rift Blink — a repositioning or control technique."
+      },
+      {
+        "id": "vael-voidspeaker-r",
+        "name": "Event Horizon",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Event Horizon — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "kora-bloodtide",
+    "name": "Kora Bloodtide",
+    "role": "Bruiser",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 740,
+      "attack": 61,
+      "armor": 31,
+      "mana": 300,
+      "move_speed": 8
+    },
+    "abilities": [
+      {
+        "id": "kora-bloodtide-q",
+        "name": "Crimson Sweep",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Crimson Sweep — a focused strike."
+      },
+      {
+        "id": "kora-bloodtide-w",
+        "name": "Blood Pact",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Blood Pact — a tactical area effect."
+      },
+      {
+        "id": "kora-bloodtide-e",
+        "name": "Reaver's March",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Reaver's March — a repositioning or control technique."
+      },
+      {
+        "id": "kora-bloodtide-r",
+        "name": "Red Deluge",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Red Deluge — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "tali-windrider",
+    "name": "Tali Windrider",
+    "role": "Carry",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 590,
+      "attack": 65,
+      "armor": 22,
+      "mana": 300,
+      "move_speed": 8.4
+    },
+    "abilities": [
+      {
+        "id": "tali-windrider-q",
+        "name": "Gale Shot",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Gale Shot — a focused strike."
+      },
+      {
+        "id": "tali-windrider-w",
+        "name": "Tailwind",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Tailwind — a tactical area effect."
+      },
+      {
+        "id": "tali-windrider-e",
+        "name": "Skyvault",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Skyvault — a repositioning or control technique."
+      },
+      {
+        "id": "tali-windrider-r",
+        "name": "Stormflight",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Stormflight — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "mordecai-graveborn",
+    "name": "Mordecai Graveborn",
+    "role": "Tank",
+    "faction": "Dawn Covenant",
+    "stats": {
+      "health": 850,
+      "attack": 48,
+      "armor": 38,
+      "mana": 260,
+      "move_speed": 7.3
+    },
+    "abilities": [
+      {
+        "id": "mordecai-graveborn-q",
+        "name": "Grave Grasp",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Grave Grasp — a focused strike."
+      },
+      {
+        "id": "mordecai-graveborn-w",
+        "name": "Soul Bulwark",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Soul Bulwark — a tactical area effect."
+      },
+      {
+        "id": "mordecai-graveborn-e",
+        "name": "Crypt March",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Crypt March — a repositioning or control technique."
+      },
+      {
+        "id": "mordecai-graveborn-r",
+        "name": "Army Eternal",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Army Eternal — the hero's signature ultimate ability."
+      }
+    ]
+  },
+  {
+    "id": "eira-dreamsinger",
+    "name": "Eira Dreamsinger",
+    "role": "Support",
+    "faction": "Eclipse Legion",
+    "stats": {
+      "health": 650,
+      "attack": 43,
+      "armor": 26,
+      "mana": 420,
+      "move_speed": 7.9
+    },
+    "abilities": [
+      {
+        "id": "eira-dreamsinger-q",
+        "name": "Lullaby",
+        "slot": "Q",
+        "kind": "damage",
+        "cooldown": 8,
+        "mana_cost": 55,
+        "description": "Lullaby — a focused strike."
+      },
+      {
+        "id": "eira-dreamsinger-w",
+        "name": "Lucid Shield",
+        "slot": "W",
+        "kind": "control",
+        "cooldown": 12,
+        "mana_cost": 70,
+        "description": "Lucid Shield — a tactical area effect."
+      },
+      {
+        "id": "eira-dreamsinger-e",
+        "name": "Dreamstep",
+        "slot": "E",
+        "kind": "mobility",
+        "cooldown": 16,
+        "mana_cost": 90,
+        "description": "Dreamstep — a repositioning or control technique."
+      },
+      {
+        "id": "eira-dreamsinger-r",
+        "name": "Oneiric Finale",
+        "slot": "R",
+        "kind": "ultimate",
+        "cooldown": 75,
+        "mana_cost": 150,
+        "description": "Oneiric Finale — the hero's signature ultimate ability."
+      }
+    ]
+  }
+]
