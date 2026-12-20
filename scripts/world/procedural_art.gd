@@ -1,5 +1,8 @@
 extends RefCounted
 
+const KAYKIT_CHARACTER_ROOT := "res://assets/third_party/kaykit-adventurers/addons/kaykit_character_pack_adventures/Characters/gltf/"
+const KAYKIT_MODELS := ["Knight.glb", "Barbarian.glb", "Mage.glb", "Rogue.glb", "Rogue_Hooded.glb"]
+
 static func _material(color: Color, metallic: float = 0.0, roughness: float = 0.82) -> StandardMaterial3D:
 	var material := StandardMaterial3D.new()
 	material.albedo_color = color
@@ -34,6 +37,48 @@ static func _capsule(parent: Node3D, position: Vector3, radius: float, height: f
 	return mesh_instance
 
 static func create_hero_visual(team_id: int, hero_id: int) -> Node3D:
+	var character_path := KAYKIT_CHARACTER_ROOT + KAYKIT_MODELS[posmod(hero_id, KAYKIT_MODELS.size())]
+	if ResourceLoader.exists(character_path):
+		var character_scene := load(character_path) as PackedScene
+		if character_scene != null:
+			var model := character_scene.instantiate()
+			var wrapper := Node3D.new()
+			wrapper.name = "HeroVisual_%02d" % hero_id
+			wrapper.add_child(model)
+			wrapper.scale = Vector3.ONE * 1.35
+			_play_idle(model)
+			_add_team_marker(wrapper, team_id)
+			return wrapper
+	return _create_procedural_hero_visual(team_id, hero_id)
+
+static func _play_idle(root: Node) -> void:
+	var players := root.find_children("*", "AnimationPlayer", true, false)
+	for candidate in players:
+		var player := candidate as AnimationPlayer
+		if player == null:
+			continue
+		for animation_name in player.get_animation_list():
+			if String(animation_name).to_lower().contains("idle"):
+				player.play(animation_name)
+				return
+
+static func _add_team_marker(parent: Node3D, team_id: int) -> void:
+	var marker := MeshInstance3D.new()
+	var mesh := CylinderMesh.new()
+	mesh.top_radius = 0.72
+	mesh.bottom_radius = 0.72
+	mesh.height = 0.035
+	mesh.radial_segments = 28
+	marker.mesh = mesh
+	marker.position.y = 0.04
+	var material := StandardMaterial3D.new()
+	material.albedo_color = Color(0.20, 0.58, 0.94, 0.55) if team_id == 0 else Color(0.90, 0.24, 0.18, 0.55)
+	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	marker.material_override = material
+	parent.add_child(marker)
+
+static func _create_procedural_hero_visual(team_id: int, hero_id: int) -> Node3D:
 	var root := Node3D.new()
 	var team_color := Color(0.20, 0.58, 0.94) if team_id == 0 else Color(0.88, 0.25, 0.20)
 	var armor := Color(0.16, 0.22, 0.29) if hero_id % 3 != 1 else Color(0.22, 0.17, 0.34)

@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: recursive
       - name: Download Godot 4.8 stable
         run: |
           curl -L --fail --retry 3 -o godot.zip \

@@ -1,0 +1,3 @@
+[submodule "assets/third_party/kaykit-adventurers"]
+	path = assets/third_party/kaykit-adventurers
+	url = https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0.git

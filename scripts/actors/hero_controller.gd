@@ -4,6 +4,7 @@ class_name HeroController
 const Art = preload("res://scripts/world/procedural_art.gd")
 
 var team_id := 0
+var hero_id := 0
 var move_input := Vector2.ZERO
 var move_speed := 8.2
 var max_health := 760.0
@@ -24,7 +25,7 @@ func _ready() -> void:
 	collision.shape = capsule
 	collision.position.y = 1.05
 	add_child(collision)
-	visual_root = Art.create_hero_visual(team_id, 0)
+	visual_root = Art.create_hero_visual(team_id, hero_id)
 	add_child(visual_root)
 
 func _unhandled_input(event: InputEvent) -> void:
