@@ -146,11 +146,12 @@ func _build_bases() -> void:
 func _build_towers() -> void:
 	for lane in lane_paths:
 		for team in [0, 1]:
-			for progress in [0.30, 0.43]:
-				var t := progress if team == 0 else 1.0 - progress
-				var segment_float := t * float(lane.size() - 1)
-				var segment := mini(int(segment_float), lane.size() - 2)
-				var blend := segment_float - float(segment)
+			for progress_value in [0.30, 0.43]:
+				var progress: float = float(progress_value)
+				var t: float = progress if team == 0 else 1.0 - progress
+				var segment_float: float = t * float(lane.size() - 1)
+				var segment: int = mini(int(segment_float), lane.size() - 2)
+				var blend: float = segment_float - float(segment)
 				var position: Vector3 = lane[segment].lerp(lane[segment + 1], blend)
 				var tower := TowerScript.new()
 				tower.team_id = team

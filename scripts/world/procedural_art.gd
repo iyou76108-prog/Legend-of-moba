@@ -37,7 +37,8 @@ static func _capsule(parent: Node3D, position: Vector3, radius: float, height: f
 	return mesh_instance
 
 static func create_hero_visual(team_id: int, hero_id: int) -> Node3D:
-	var character_path := KAYKIT_CHARACTER_ROOT + KAYKIT_MODELS[posmod(hero_id, KAYKIT_MODELS.size())]
+	var model_index: int = posmod(hero_id, KAYKIT_MODELS.size())
+	var character_path: String = KAYKIT_CHARACTER_ROOT + KAYKIT_MODELS[model_index]
 	if ResourceLoader.exists(character_path):
 		var character_scene := load(character_path) as PackedScene
 		if character_scene != null:
@@ -48,7 +49,9 @@ static func create_hero_visual(team_id: int, hero_id: int) -> Node3D:
 			wrapper.scale = Vector3.ONE * 1.35
 			_play_idle(model)
 			_add_team_marker(wrapper, team_id)
+			print("Loaded licensed GLB hero model: ", KAYKIT_MODELS[model_index])
 			return wrapper
+	push_warning("Licensed KayKit GLB not found. Using temporary fallback art for hero %d." % hero_id)
 	return _create_procedural_hero_visual(team_id, hero_id)
 
 static func _play_idle(root: Node) -> void:
@@ -94,9 +97,9 @@ static func _create_procedural_hero_visual(team_id: int, hero_id: int) -> Node3D
 	_capsule(root, Vector3(-0.22, 0.27, 0.0), 0.15, 0.62, Color(0.13, 0.16, 0.20))
 	_capsule(root, Vector3(0.22, 0.27, 0.0), 0.15, 0.62, Color(0.13, 0.16, 0.20))
 	var crest := MeshInstance3D.new()
-	var crest_mesh := ConeMesh.new()
-	crest_mesh.bottom_radius = 0.24
+	var crest_mesh := CylinderMesh.new()
 	crest_mesh.top_radius = 0.025
+	crest_mesh.bottom_radius = 0.24
 	crest_mesh.height = 0.48
 	crest_mesh.radial_segments = 7
 	crest.mesh = crest_mesh
@@ -144,9 +147,9 @@ static func create_tower_visual(team_id: int) -> Node3D:
 	shaft.material_override = _material(stone)
 	root.add_child(shaft)
 	var crown := MeshInstance3D.new()
-	var crown_mesh := ConeMesh.new()
-	crown_mesh.bottom_radius = 0.85
+	var crown_mesh := CylinderMesh.new()
 	crown_mesh.top_radius = 0.12
+	crown_mesh.bottom_radius = 0.85
 	crown_mesh.height = 1.0
 	crown_mesh.radial_segments = 8
 	crown.mesh = crown_mesh
@@ -182,9 +185,9 @@ static func create_tree_trunk_mesh() -> Mesh:
 	return mesh
 
 static func create_tree_crown_mesh() -> Mesh:
-	var mesh := ConeMesh.new()
-	mesh.bottom_radius = 1.25
+	var mesh := CylinderMesh.new()
 	mesh.top_radius = 0.0
+	mesh.bottom_radius = 1.25
 	mesh.height = 3.2
 	mesh.radial_segments = 7
 	return mesh

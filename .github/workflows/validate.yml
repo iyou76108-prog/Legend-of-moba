@@ -18,9 +18,21 @@ jobs:
             https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
           unzip -q godot.zip -d godot-bin
           chmod +x godot-bin/Godot_v4.8-stable_linux.x86_64
-      - name: Import project in headless mode
-        run: godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --editor --path . --quit
-      - name: Run project headlessly
-        run: timeout 20s godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --path . --quit-after 5
-      - name: Validate game catalogs
+      - name: Import project in headless mode and fail on script errors
+        run: |
+          set -o pipefail
+          godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --editor --path . --quit 2>&1 | tee /tmp/godot-import.log
+          if grep -Eq 'SCRIPT ERROR:|ERROR: Failed to load script|ERROR: Failed to load resource' /tmp/godot-import.log; then
+            echo "Godot import reported script/resource errors."
+            exit 1
+          fi
+      - name: Run project headlessly and fail on script errors
+        run: |
+          set -o pipefail
+          timeout 20s godot-bin/Godot_v4.8-stable_linux.x86_64 --headless --path . --quit-after 5 2>&1 | tee /tmp/godot-run.log
+          if grep -Eq 'SCRIPT ERROR:|ERROR: Failed to load script|ERROR: Failed to load resource' /tmp/godot-run.log; then
+            echo "Godot runtime reported script/resource errors."
+            exit 1
+          fi
+      - name: Validate game catalogs and imported assets
         run: python3 tests/test_catalogs.py
